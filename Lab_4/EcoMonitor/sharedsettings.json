@@ -1,0 +1,6 @@
+{
+  "ApplicationName": "EcoMonitor",
+  "MonitoringSettings": {
+    "RefreshInterval": 60
+  }
+}
