@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+Debug/
+Release/
+publish/
+
+# NuGet
+packages/
+*.nupkg
+
+# Database
+*.mdf
+*.ldf
+*.bak
+
+# Secrets
+secrets.json
+.env
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.rar
+*.7z
