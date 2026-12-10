@@ -1,0 +1,13 @@
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.csproj.AssemblyReference.cache
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.AssemblyInfoInputs.cache
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.AssemblyInfo.cs
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.csproj.CoreCompileInputs.cache
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\bin\Debug\net11.0\EcoMonitor.Core1.deps.json
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\bin\Debug\net11.0\EcoMonitor.Core1.dll
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\bin\Debug\net11.0\EcoMonitor.Core1.pdb
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.dll
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\refint\EcoMonitor.Core1.dll
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonitor.Core1.pdb
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\ref\EcoMonitor.Core1.dll
+C:\Users\roman\source\repos\EcoMonitor\EcoMonitor.Core1\obj\Debug\net11.0\EcoMonit.93AB0EB2.Up2Date
